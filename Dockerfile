@@ -1,4 +1,4 @@
-FROM postgres:18-trixie
+FROM postgres:19-trixie
 
 # Configuration Parameters
 LABEL maintainer="PostgSail - https://github.com/xbgmsharp/PostgSail"
